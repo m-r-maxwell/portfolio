@@ -18,3 +18,4 @@ Here's a list of some of the  personal projects I've worked on.
 - [Network Utils](../networking)
 - [Fitness](../fitness)
 - [OSRS GE Prices](../osrs-ge-price)
+- [Seed](../seed)

@@ -1,0 +1,26 @@
+/* Keep the homepage portrait close-framed without changing the source photo. */
+.centered .about .avatar {
+  position: relative;
+  width: min(24rem, 70vw);
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 1.2rem;
+}
+
+.centered .about .avatar img {
+  position: absolute;
+  top: -13%;
+  left: 50%;
+  width: 180%;
+  max-width: none;
+  height: auto;
+  border-radius: 0;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 768px) {
+  .centered .about .avatar {
+    width: min(18rem, 70vw);
+  }
+}

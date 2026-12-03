@@ -20,7 +20,7 @@ author = "Matt Maxwell"
 description = "Matt Maxwell's Portfolio"
 keywords = "Software engineer, full stack, web developer, portfolio, resume"
 info = ["Software Engineer", "Full Stack Developer", "Explorer"]
-avatarURL = "img/me.png"
+avatarURL = "img/portrait.jpg"
 favicon = "img/favicon.ico"
 dateFormat = "January 2, 2006"
 since = 2018
@@ -31,7 +31,7 @@ hideColorSchemeToggle = true
 # Series see also post count
 maxSeeAlsoItems = 5
 # Custom CSS
-customCSS = []
+customCSS = ["css/portrait.css"]
 # Custom SCSS, file path is relative to Hugo's asset folder (default: {your project root})
 customSCSS = []
 

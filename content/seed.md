@@ -4,41 +4,21 @@ date = 2025-07-28T21:30:47-04:00
 draft = false
 +++
 
-# Overview
+Seed is a Python CLI for creating reproducible synthetic data for development and tests. I built it to replace hand-written fixtures with reusable configurations. It's a working prototype.
 
-Seed is a CLI tool for generating realistic test data for people, products, loans, companies, orders, and reviews. The generated data can be printed to the console or saved to CSV or Parquet files for use in development, testing, or analytics. I came up with this while doing some machine learning algorithms to make my overall life easier by being able to generate data.
+## What it does
 
+- Generate realistic people, product, and order records.
+- Define datasets in YAML and validate a configuration before running it.
+- Generate related tables with consistent references, such as customers and their orders.
 
-# Example Usage
+## Examples
 
-## Print generated data to console
 ```sh
-seed data --people 5 --products 3
+seed generate people --count 10 --seed 42
+seed generate --config examples/ecommerce.yaml --seed 42 --format csv --output ./fixtures
 ```
 
-## Save generated data to CSV
-```sh
-seed data --people 10 --file people --format csv
-```
-This will create `people.csv` in the current directory.
+Run the second example from the repository root. It generates related customer, product, and order CSV files. The same seed makes a run reproducible.
 
-## Save generated data to Parquet
-```sh
-seed data --people 10 --file people --format parquet
-```
-This will create `people.parquet` in the current directory.
-
-## Generate multiple types of data
-```sh
-seed data --people 5 --products 5 --loan 2 --companies 2 --file all_data --format csv
-```
-
-# Supported Flags
-- `--people, -p` Number of people records to generate
-- `--products, -P` Number of products records to generate
-- `--loan, -l` Number of loan records to generate
-- `--companies, -c` Number of companies records to generate
-- `--orders, -o` Number of orders records to generate
-- `--reviews, -r` Number of reviews records to generate
-- `--file, -f` Filename to save the generated data (optional)
-- `--format, -F` File format to save the data: `csv` or `parquet` (optional)
+See the [Seed repository](https://github.com/m-r-maxwell/seed) for setup and example configurations.

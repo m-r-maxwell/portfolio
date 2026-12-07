@@ -5,7 +5,7 @@ draft = false
 +++
 
 
-![Main Menu](/tiny-arena.png "Main menu for Tiny Arena")
+![Main Menu](../img/tiny-arena.png "Main menu for Tiny Arena")
 
 Over the course of 2023 I dipped my toes into more serious game development.  However, I started off with Unity before deciding to pivot to using Godot 4 and using GDScript instead of using C#.
 The game ended up being a 2D sprite-based game using assets from Kenney Tiny Dungeon as well as music that was in the public domain.
@@ -14,4 +14,4 @@ The GitHub repo is [Tiny Arena](https://www.github.com/m-r-maxwell/tinyarena). I
 Here is a quick demo of the game in action…
 
 
-![Demo Video](../img/tinyarena.mp4)
+[Watch the Tiny Arena demo (MP4)](../img/tinyarena.mp4)
